@@ -1,0 +1,11 @@
+# CLI command to create env using this file:
+# conda env create -f conda.yaml
+
+name: py_gui_sandbox
+channels:
+  - conda-forge
+dependencies:
+  - python=3.10
+  - pip>=22
+  - pip:
+      - -r requirements.txt
